@@ -92,6 +92,8 @@ Reporting for the U.S. Census Bureau Marissa Nicole Davila describes the impacts
 
 Table From: "[Monthly and Episodic Poverty: 2024](https://www2.census.gov/library/publications/2026/demo/p70br-216.pdf#page=5)" page 5  
 
+The Bureau of Labor Statistics presents analogous observations/measurements for [Unemployment rates for people 25 years and older by educational attainment](https://www.bls.gov/charts/employment-situation/unemployment-rates-for-persons-25-years-and-older-by-educational-attainment.htm), where unemployment (under relatively economic conditions) is twice as high for those with less than a high school deploma compared to those with a bachelor's degree or higher.  
+
 The relatively dramatic differences in income can make a huge difference over the 40 or more years that many of us will work and positively influence one's ability to prepare for retirement. Take a look at the macro view of wealth and educational attainment from the Federal Reserve](https://www.federalreserve.gov/releases/z1/dataviz/dfa/distribute/chart/#quarter:0;series:Net%20worth;demographic:education;population:all;units:shares;range:1989.3,2025.1) and "[Wealth of Households: 2025](https://www2.census.gov/library/publications/2026/demo/p60-289.pdf#page=8)" (page 2/8) from the U.S. Census.  
 
 <img src="images/Income_by_Educational_Attainment_of_Householder_US_Census_2026.png">  
